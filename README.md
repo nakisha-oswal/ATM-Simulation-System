@@ -11,4 +11,4 @@ A Java-based ATM simulation project implementing banking operations using object
 - Balance checking
 - User authentication
 ## Purpose
-This project demonstrates banking operationand Java programming cincepts
+This project demonstrates banking operation and Java programming concepts.
